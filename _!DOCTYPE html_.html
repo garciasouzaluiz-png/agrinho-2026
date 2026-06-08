@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprenda Agro Sustentável</title>
+    <style>
+        /* Reset básico e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Área de destaque com imagem de fundo do Agro */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #a3e635;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            background-color: #4ade80;
+            color: #064e3b;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #22c55e;
+            transform: scale(1.05);
+        }
+
+        /* Seção de Conteúdo Dinâmico (Cards) */
+        .conteudo {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .conteudo h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #064e3b;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+            border-bottom: 5px solid #4ade80;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #166534;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #064e3b;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>O Futuro é Agro Sustentável</h1>
+        <p>Aprenda como a tecnologia e o respeito à natureza estão revolucionando a forma como produzimos nossos alimentos e preservamos o planeta.</p>
+        <a href="#aprender" class="btn">Começar a Aprender</a>
+    </header>
+
+    <main id="aprender" class="conteudo">
+        <h2>Pilares da Sustentabilidade no Campo</h2>
+        
+        <div class="grid-cards">
+
+            <a href="rotacao-culturas.html" class="card-link">
+                <div class="card">
+                    <h3>🔄 Rotação de Culturas</h3>
+                    <p>Alternar o tipo de planta cultivada na mesma área ajuda a melhorar a saúde do solo, evita pragas e reduz a necessidade de fertilizantes químicos.</p>
+                </div>
+            </a>
+
+            <a href="gestao-agua.html" class="card-link">
+                <div class="card">
+                    <h3>💧 Gestão Inteligente de Água</h3>
+                    <p>Uso de tecnologias como irrigação por gotejamento e sensores de umidade para usar a quantidade exata de água, evitando desperdícios e protegendo nascentes.</p>
+                </div>
+            </a>
+
+            <a href="controle-biologico.html" class="card-link">
+                <div class="card">
+                    <h3>🐞 Controle Biológico</h3>
+                    <p>Em vez de agrotóxicos nocivos, os agricultores utilizam insetos predadores naturais e bactérias benéficas para combater pragas que destroem as plantações.</p>
+                </div>
+            </a>
+
+            <a href="ilpf.html" class="card-link">
+                <div class="card">
+                    <h3>🌳 Integração Lavoura-Pecuária-Floresta (ILPF)</h3>
+                    <p>Um sistema que junta plantações, árvores e criação de gado no mesmo espaço, gerando sombra para os animais, madeira e recuperando o solo.</p>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal Agro Sustentável. Protegendo o amanhã, hoje.</p>
+    </footer>
+
+</body>
+</html>
